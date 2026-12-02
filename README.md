@@ -34,7 +34,7 @@ stock-forecast-app/
 ## Run Locally
 
 ```bash
-git clone https://github.com/faridhasan2020/Project-04/stock-forecast-app.git
+git clone https://github.com/faridhasan2020/Stock-Price-Forecasting-App.git
 cd stock-forecast-app
 
 python -m venv venv
